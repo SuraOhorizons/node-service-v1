@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: node-service-v1
+  description: Backend Node.js generado desde el golden path base (agnóstico, sin lógica de negocio)
+spec:
+  type: service
+  lifecycle: experimental
+  owner: platform-engineering
